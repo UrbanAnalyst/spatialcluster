@@ -36,16 +36,13 @@ The easiest way to install `spatialcluster` is be enabling the
 [corresponding `r-universe`](https://mpadge.r-universe.dev/):
 
 ``` r
-options (repos = c (
-    mpadge = "https://mpadge.r-universe.dev",
-    CRAN = "https://cloud.r-project.org"
-))
-```
-
-The package can then be installed as usual with,
-
-``` r
-install.packges ("spatialcluster")
+install.packages(
+    'spatialcluster',
+    repos = c(
+        'https://urbananalyst.r-universe.dev',
+        'https://cloud.r-project.org'
+    )
+)
 ```
 
 Alternatively, the package can also be installed using any of the
