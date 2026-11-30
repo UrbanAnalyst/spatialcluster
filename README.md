@@ -19,9 +19,7 @@ The package includes both an implementation of the REDCAP collection of
 efficient yet approximate algorithms described in [D. Guo’s 2008 paper,
 “Regionalization with dynamically constrained agglomerative clustering
 and
-partitioning.”](https://www.tandfonline.com/doi/abs/10.1080/13658810701674970)
-(pdf available
-[here](https://www.semanticscholar.org/paper/Regionalization-with-dynamically-constrained-and-Guo/ead17df8aaa1aed0e433b3ae1ec1ec5c7e785b2b),
+partitioning.”](https://www.tandfonline.com/doi/abs/10.1080/13658810701674970),
 with extension to covariance matrices, and a new technique for computing
 clusters using complete data sets. The package is also designed to
 analyse matrices of spatial interactions (counts, densities) between
