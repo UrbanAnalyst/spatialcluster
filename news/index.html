@@ -17,7 +17,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">spatialcluster</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.2.1.012</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.3.0</span>
       </span>
     </div>
 
@@ -50,17 +50,6 @@
       <small>Source: <a href="https://github.com/UrbanAnalyst/spatialcluster/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
-    <div class="section level2">
-<h2 class="page-header" data-toc-text="0.2.0.00" id="spatialcluster-02000x-current-dev-version">spatialcluster 0.2.0.00X (current dev version)<a class="anchor" aria-label="anchor" href="#spatialcluster-02000x-current-dev-version"></a></h2>
-<ul><li>New <code>boundary</code> parameter for <code><a href="../reference/scl_redcap.html">scl_redcap()</a></code> and <code><a href="../reference/scl_full.html">scl_full()</a></code>: spatial neighbours are taken from a constrained Delaunay triangulation within the boundary of the study region (via the ‘cdtr’ package), so that no neighbour edges cross outside it (<a href="https://github.com/UrbanAnalyst/spatialcluster/issues/5" class="external-link">#5</a>).</li>
-<li>Allow ‘dmat’ to be long-form as well as square (<a href="https://github.com/UrbanAnalyst/spatialcluster/issues/8" class="external-link">#8</a>)</li>
-<li>Finish main vignette</li>
-<li>Fix <code>shortest</code> parameter behaviour for <code><a href="../reference/scl_full.html">scl_full()</a></code> and <code><a href="../reference/scl_redcap.html">scl_redcap()</a></code>: initial clusters are always formed from spatially nearest neighbours, and <code>shortest</code> determines only how clusters are then merged (<a href="https://github.com/UrbanAnalyst/spatialcluster/issues/28" class="external-link">#28</a>).</li>
-<li>
-<code><a href="../reference/scl_full.html">scl_full()</a></code> no longer collapses to single shortest edges when <code>shortest = FALSE</code> (<a href="https://github.com/UrbanAnalyst/spatialcluster/issues/28" class="external-link">#28</a>).</li>
-<li>Document return value of <code><a href="../reference/scl_full.html">scl_full()</a></code> and add example for <code><a href="../reference/plot_merges.html">plot_merges()</a></code>.</li>
-<li>Refactor long functions (<code><a href="../reference/plot.scl.html">plot.scl()</a></code>, <code><a href="../reference/scl_full.html">scl_full()</a></code>, <code><a href="../reference/scl_redcap.html">scl_redcap()</a></code>) into smaller internal helpers; no change in behaviour.</li>
-</ul></div>
   </div>
 
   <div class="col-md-3 hidden-xs hidden-sm" id="pkgdown-sidebar">
