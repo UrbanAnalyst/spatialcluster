@@ -1,4 +1,14 @@
-# spatialcluster 0.2.0.00X (current dev version)
+# v0.3 - first CRAN version
+
+- Replace 'tripack' dependency with 'deldir' (#25).
+- Require R >= 4.1.0 (#30).
+- Tidy internal C++ code; no change in behaviour.
+- Expand package title and description, including DOI of 'REDCAP' paper (#21).
+- Update package URLs to the 'UrbanAnalyst' organisation, and fix broken links.
+
+---
+
+# v0.2.0.00X
 
 - New `boundary` parameter for `scl_redcap()` and `scl_full()`: spatial
   neighbours are taken from a constrained Delaunay triangulation within the
